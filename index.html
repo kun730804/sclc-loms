@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCL LOMS 系統</title>
+    <script>
+        // 網頁一打開，立刻強制跳轉到你的 GAS 網址
+        window.onload = function() {
+            var gasUrl = "https://script.google.com/macros/s/AKfycbzwSTs5CUfc5y2tVO0ykL78vWATXmnJUrfBIQjXf2HbLoUXxHI6Y-iqPYPaTDirZx5z/exec";
+            // 使用 replace 方式跳轉，這樣使用者按「上一頁」才不會卡在跳板頁
+            window.location.replace(gasUrl);
+        };
+    </script>
+</head>
+<body style="text-align: center; padding-top: 50px; font-family: Arial, sans-serif;">
+    <h2>SCL 營運儀表板載入中...</h2>
+    <p>若系統沒有自動跳轉，請 <a href="https://script.google.com/macros/s/AKfycbzwSTs5CUfc5y2tVO0ykL78vWATXmnJUrfBIQjXf2HbLoUXxHI6Y-iqPYPaTDirZx5z/exec">點擊這裡手動進入</a>。</p>
+</body>
+</html>
